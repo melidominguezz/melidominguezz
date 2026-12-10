@@ -1,5 +1,5 @@
 
-# ¡Hola! Soy Melina Domínguez
+# ¡Hola! Soy Melina Barrón Domínguez
 
 **Tecnología | Data Analytics | Business Intelligence | Desarrollo de software**
 
