@@ -58,7 +58,7 @@ Combino conocimientos técnicos con experiencia en análisis funcional, gestión
 
 ## Proyectos destacados
 
-### 📊 [Banking Portfolio Analytics](https://github.com/melidominguezz/bankingPortfolioAnalytics)
+### 📊 [Banking Portfolio Analytics](https://github.com/melidominguezz/banking-portfolio-analytics)
 
 Proyecto integral de análisis de cartera bancaria y detección de oportunidades comerciales utilizando datos sintéticos.
 
