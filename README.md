@@ -58,6 +58,20 @@ Combino conocimientos técnicos con experiencia en análisis funcional, gestión
 
 ## Proyectos destacados
 
+### [RendiCoop](https://github.com/melidominguezz/rendi-coop)
+
+![Estado: en progreso](https://img.shields.io/badge/Estado-En%20progreso-F2B134?style=flat-square)
+
+Proyecto personal de automatización administrativa para la preparación de rendiciones de viáticos laborales, orientado a backend e integración de APIs.
+
+- Ingeniería de requerimientos y modelado de procesos AS-IS y TO-BE.
+- Casos de uso, reglas de negocio, modelo conceptual y criterios de aceptación.
+- Definición del MVP, priorización MoSCoW y trazabilidad.
+
+**Etapa actual:** análisis funcional consolidado; viabilidad técnica pendiente. Sin implementación aún.
+
+[Consultar documentación](https://github.com/melidominguezz/rendi-coop/tree/main/docs)
+
 ### 📊 [Banking Portfolio Analytics](https://github.com/melidominguezz/banking-portfolio-analytics)
 
 Proyecto integral de análisis de cartera bancaria y detección de oportunidades comerciales utilizando datos sintéticos.
