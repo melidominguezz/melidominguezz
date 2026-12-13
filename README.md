@@ -62,15 +62,18 @@ Combino conocimientos técnicos con experiencia en análisis funcional, gestión
 
 ![Estado: en progreso](https://img.shields.io/badge/Estado-En%20progreso-F2B134?style=flat-square)
 
-Proyecto personal de automatización administrativa para la preparación de rendiciones de viáticos laborales, orientado a backend e integración de APIs.
+Sistema de automatización administrativa de viáticos laborales, surgido de una necesidad operativa real del sector bancario y orientado a backend e integración de servicios externos.
 
-- Ingeniería de requerimientos y modelado de procesos AS-IS y TO-BE.
-- Casos de uso, reglas de negocio, modelo conceptual y criterios de aceptación.
-- Definición del MVP, priorización MoSCoW y trazabilidad.
+- Ingeniería de requerimientos, modelado AS-IS y TO-BE, reglas de negocio, criterios de aceptación, MVP y trazabilidad.
+- Pruebas de concepto con Playwright: navegación automatizada, interacción con HTML, descarga de PDF y persistencia de sesiones en entornos de prueba.
+- Integración experimental con Gmail API: autenticación OAuth 2.0, reutilización de tokens, búsqueda de correos y consulta de metadatos.
+- Desarrollo de un parser de recibos de Uber en HTML con BeautifulSoup para extraer fechas, importes, direcciones y horarios.
 
-**Etapa actual:** análisis funcional consolidado; viabilidad técnica pendiente. Sin implementación aún.
+**Tecnologías utilizadas en las pruebas de concepto:** Python, Playwright, Gmail API, OAuth 2.0 y BeautifulSoup.
 
-[Consultar documentación](https://github.com/melidominguezz/rendi-coop/tree/main/docs)
+**Etapa actual:** evaluación de viabilidad técnica. Las integraciones experimentales aún no constituyen una implementación productiva; el acceso directo a Uber sigue pendiente de validación.
+
+[Documentación](https://github.com/melidominguezz/rendi-coop/tree/main/docs) · [Pruebas con Playwright](https://github.com/melidominguezz/rendi-coop/tree/main/experiments/playwright) · [Investigación Gmail](https://github.com/melidominguezz/rendi-coop/tree/spike/gmail-feasibility)
 
 ### 📊 [Banking Portfolio Analytics](https://github.com/melidominguezz/banking-portfolio-analytics)
 
