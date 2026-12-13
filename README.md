@@ -1,5 +1,5 @@
 
-# ¡Hola! Soy Melina Barron Domínguez
+# ¡Hola! Soy Melina Barron
 
 **Estudiante de Ciencia de Datos (UBA) | Data Analytics | Business Intelligence | Automatización de procesos**
 
